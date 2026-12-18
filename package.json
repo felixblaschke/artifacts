@@ -1,0 +1,45 @@
+{
+  "name": "artifacts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Agent skill that renders Markdown and HTML artifacts as a local browser review and hands the feedback back to any agent via the clipboard.",
+  "keywords": [
+    "agent-skill",
+    "artifacts",
+    "review",
+    "markdown",
+    "html"
+  ],
+  "homepage": "https://github.com/felixblaschke/artifacts#readme",
+  "bugs": {
+    "url": "https://github.com/felixblaschke/artifacts/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/felixblaschke/artifacts.git"
+  },
+  "author": "Felix Blaschke",
+  "contributors": [
+    "Nick Nisi"
+  ],
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.6"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "test:browser": "node --test test/browser.mjs"
+  },
+  "dependencies": {
+    "diff2html": "3.8.13",
+    "github-markdown-css": "5.9.0",
+    "highlight.js": "11.12.0",
+    "marked": "18.4.1",
+    "modern-screenshot": "4.7.0",
+    "pele": "1.13.0"
+  },
+  "devDependencies": {
+    "playwright": "1.64.1"
+  }
+}
